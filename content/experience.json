@@ -8,7 +8,8 @@
           "title": "현대자동차그룹 ICT 본부 BE Developer",
           "content": [
             "현대자동차그룹 ICT 본부에서 백엔드 개발자로 근무하며, 그룹사 내/외부에 제공하는 API를 개발하고 있습니다. <br />",
-            "주요 기술: Kotlin, Spring Boot, MySql, Redis, MongoDB, Kafka<br />"
+            "주요 기술: Kotlin, Spring Boot, MySql, Redis, MongoDB, Kafka<br />",
+            "주요 업무: kafka, tirno 기반의 사내 차량 데이터 사외 연계 전송 API 개발, 차량 데이터 API 플랫폼 설계/개발/운영 업무"
           ]
         },
         {
